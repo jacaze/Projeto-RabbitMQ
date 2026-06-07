@@ -1,0 +1,26 @@
+{
+  "name": "rabbitmq-logs-ingestion",
+  "version": "1.0.0",
+  "description": "Ingestão massiva de 4 milhões de logs com RabbitMQ e Node.js (sem Docker)",
+  "main": "index.js",
+  "scripts": {
+    "producer": "node producer/producer.js",
+    "worker": "node consumer/worker.js",
+    "worker:multiple": "node consumer/worker-manager.js",
+    "setup": "node config/setup-queue.js",
+    "monitor": "node scripts/monitor.js",
+    "install:rabbitmq": "bash scripts/install-rabbitmq.sh",
+    "start:rabbitmq": "bash scripts/start-rabbitmq.sh",
+    "stop:rabbitmq": "bash scripts/stop-rabbitmq.sh"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.3",
+    "csv-parser": "^3.2.1",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,16 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente (NUNCA subir — tem senha)
+.env
+
+# Dados pesados
+data/*.EMPRECSV
+data/*.csv
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
